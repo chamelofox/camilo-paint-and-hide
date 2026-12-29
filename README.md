@@ -8,4 +8,4 @@ Studio website for CamiloFox — solo and multiplayer games and apps for Android
 - `/terms/` — Terms
 - `/support/` — Support
 
-Contact: chamelofox@gmail.com
+Contact: support@chamelofox.com
